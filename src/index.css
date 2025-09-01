@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme{
+    --font-libre: "Libre Baskerville", serif;
+    
+    --color-grey400: #7D7D7D;
+    --color-grey200: #D8D8D8;
+    --color-grey150: #E5E5E5;
+    --color-grey100: #F3F3F3;
+
+    --shadow-custom: inset 0px -20px 16px -18px rgba(0, 0, 0, 0.35);
+}
+
